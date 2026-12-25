@@ -1,0 +1,17 @@
+{
+  "name": "nexora-dht-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@noble/ed25519": "^3.3.0",
+    "bittorrent-dht": "^11.0.12",
+    "bittorrent-dht-sodium": "^1.2.0",
+    "ed25519-supercop": "^2.0.1"
+  }
+}
